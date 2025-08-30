@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "ticketing-system"
+version = "0.1.0"
+description = "Ticketing system to handle help desk requests."
+authors = ["Yali Miranda <yali.mirandac@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12"
+fastapi = "^0.116.1"
+uvicorn = "^0.35.0"
+sqlalchemy = "^2.0.43"
+alembic = "^1.16.5"
+passlib = "^1.7.4"
+python-jose = "^3.5.0"
+bcrypt = "^4.3.0"
+pydantic = "^2.11.7"
+python-dotenv = "^1.0.1"
+psycopg2-binary = "^2.9.10"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.3"
+httpx = "^0.28.1"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
